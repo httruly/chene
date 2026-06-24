@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">车呢</string>
+    <string name="bluetooth_status">蓝牙状态</string>
+    <string name="connected">已连接</string>
+    <string name="disconnected">未连接</string>
+    <string name="last_park_location">上次停车位置</string>
+    <string name="last_park_time">停车时间</string>
+    <string name="navigate">导航</string>
+    <string name="settings">设置</string>
+    <string name="car_bluetooth_setting">车载蓝牙设置</string>
+    <string name="set_current_bt">设置当前连接的蓝牙</string>
+    <string name="enter_bt_name">输入蓝牙名称</string>
+    <string name="save">保存</string>
+    <string name="no_location">暂无记录</string>
+    <string name="choose_nav_app">选择导航应用</string>
+    <string name="service_running">正在监控车载蓝牙</string>
+</resources>
